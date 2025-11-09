@@ -1,0 +1,12 @@
+myenv/
+__pycache__/
+*.pyc
+.env
+*.pkl
+*.pt
+*.sqlite3
+*.log
+*.Lib
+dataset/
+dataset_smartbugs/
+model_out/

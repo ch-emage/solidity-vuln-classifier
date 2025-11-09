@@ -1,0 +1,8 @@
+altair>=5.2.0
+openai>=1.40.0
+pandas>=2.2.2
+python-dotenv>=1.0.1
+scikit-learn>=1.5.0
+streamlit>=1.36.0
+torch>=2.3.0
+transformers>=4.40.0
